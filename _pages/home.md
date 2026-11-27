@@ -13,12 +13,16 @@ permalink: /
 <a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">Optimization and Decision Making</a>
 <a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">Fairness & Responsible AI</a>
 <a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">AI and Society</a>
-<a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">AI Safety & Robustness</a>
+<a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">AI Safety & Alignment</a>
+<a href="{{ site.url }}{{ site.baseurl }}/research" class="chip">Mechanistic Interpretability</a>
 </div>
 
 
-My research lies at the intersection of machine learning, optimization, fairness, and AI safety. I study a question that runs through both areas: when a decision-making system’s guarantee — that it is fair, or that it has learned the intended objective — is enforced only on an imperfect signal (a prediction, a reward signal, limited information), does that guarantee survive contact with the true outcome it was meant to protect? I study this through AI safety and alignment and through algorithmic fairness in resource allocation, grounded in real applications in agricultural markets, public health, and environmental systems in Ghana. My broader interest is in building decision-making systems that remain reliable, fair, and safe as they move from idealized guarantees to deployment in the real world.
 
+
+I am currently conducting independent research on the behaviour and reliability of machine-learning systems. My ongoing work investigates whether internal representations in language models can reveal backdoor-triggered behaviour, using controlled experiments with Pythia-70M and linear probes to examine what these signals capture and how reliably they generalize.
+
+Alongside this, my research has examined specification gaming in reinforcement learning and the effects of prediction errors on fairness in optimization-based decision-making. Across these projects, I am interested in understanding how learning systems behave, how their outcomes can diverge from intended objectives, and how we can develop more reliable methods for evaluating and improving them.
 
 
 <div class="callout callout-success" markdown="0">
@@ -33,11 +37,13 @@ My research lies at the intersection of machine learning, optimization, fairness
 
 ### About me
 
-I am a researcher and software developer from Ghana working at the intersection of machine learning, optimization, and AI safety. My path into research started with building software to solve practical problems, but I became increasingly interested in the decisions behind these systems: how predictions are used, what guarantees are made about them, and whether those guarantees actually hold once a system meets the real world.
 
-That question now runs through my research. In one line of work, I study how a reinforcement learning agent can satisfy a reward signal completely while failing the true objective it was meant to represent, and derive a constrained learning method with a provable guarantee against this failure. In another, I study the same kind of gap in a different setting: whether a fairness constraint enforced on a model’s prediction still holds once the true outcome is observed, deriving a theoretical bound and confirming the effect on real US Census income data.
+## About Me
 
-I ground this work in real, often imperfect data. Through FarmDirect, I study pricing, risk, and the economics of cutting out middlemen in Ghanaian agricultural markets, combining predictive modeling, risk-adjusted optimization, and agent-based simulation on real government price data. I have also worked on machine learning for health-risk prediction and computer-vision-based waste sorting in Ghana, and on infection-prevention research with colleagues in nursing and public health.
+I am a Ghanaian researcher with a Bachelor’s degree in Industrial Engineering from Kwame Nkrumah University of Science and Technology (KNUST), Ghana. My academic training provided me with foundations in mathematical modelling, optimization, and decision-making, which continue to shape my approach to research.
 
-Across these projects, my aim is the same: to build decision-making systems whose guarantees aren’t just technically correct, but actually trustworthy once they leave the page and meet real outcomes, real people, and real constraints.
+I have developed my knowledge of computer science and machine learning through independent study and hands-on research. My work has involved mathematical analysis, developing computational models, implementing machine-learning algorithms, and conducting experiments to investigate research questions.
 
+Alongside my research, I have served as a teaching assistant in Calculus, and Introduction to Computer Graphics. These experiences strengthened my ability to communicate technical concepts, support students with different learning needs, and make challenging material more accessible.
+
+I am committed to continuous learning and developing as an independent researcher. I value rigorous thinking, interdisciplinary perspectives, and research that contributes to a deeper understanding of complex systems and their impact on society.
