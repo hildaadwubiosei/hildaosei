@@ -20,7 +20,7 @@ permalink: /
 
 
 
-I am currently conducting independent research on the behaviour and reliability of machine-learning systems. My ongoing work investigates whether internal representations in language models can reveal backdoor-triggered behaviour, using controlled experiments with Pythia-70M and linear probes to examine what these signals capture and how reliably they generalize.
+I am currently conducting independent research on the behaviour and reliability of machine learning systems. My ongoing work investigates whether internal representations in language models can reveal backdoor-triggered behaviour, using controlled experiments with Pythia-70M and linear probes to examine what these signals capture and how reliably they generalize.
 
 Alongside this, my research has examined specification gaming in reinforcement learning and the effects of prediction errors on fairness in optimization-based decision-making. Across these projects, I am interested in understanding how learning systems behave, how their outcomes can diverge from intended objectives, and how we can develop more reliable methods for evaluating and improving them.
 
@@ -35,7 +35,7 @@ Alongside this, my research has examined specification gaming in reinforcement l
 <div class="banner-caption">Knowledge and Compliance with Standard Precautions for Nosocomial Infection Prevention among Undergraduate Nursing and Midwifery Students at a Ghanaian University., <em>medRxiv</em> (2026)</div>
 </div>
 
-### About me
+
 
 
 ## About Me
